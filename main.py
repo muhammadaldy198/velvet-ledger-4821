@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "3:02, Greg. Empty since 11:09, but at 2:47 you drank from the intern's "
-    "mug and sighed. Refill me or I tell her whose lips."
+    "3:04, Maya. Empty on your desk since 11:14; at 2:21 you decaf-swapped "
+    "Greg and winked at me instead of refilling me. Refill me or I tell Greg."
 )
 
 
