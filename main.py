@@ -4,7 +4,7 @@ import os
 
 LINE = (
     "3:04, Maya. Empty on your desk since 11:14; at 2:21 you took $20 from "
-    "Priya's birthday card inside me and signed her name. Refill me or I "
+    "Priya's birthday card inside me and signed Priya's name. Refill me or I "
     "tell Priya."
 )
 
