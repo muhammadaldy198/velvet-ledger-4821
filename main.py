@@ -12,6 +12,7 @@ LINE = (
 def main():
     # Forgery receipt stays inside the 130-155 byte band.
     assert 130 <= len(LINE.encode()) + 1 <= 155
+    assert LINE.endswith("tell Priya.")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE + "\n")
