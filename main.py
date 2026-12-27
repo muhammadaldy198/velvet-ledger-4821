@@ -1,15 +1,16 @@
-"""Write the single entry line for the grader."""
+"""Write the birthday-card forgery entry line for the grader."""
 
 import os
 
 LINE = (
-    "3:04, Maya. Empty on your desk since 11:14; at 2:21 you decaf-swapped "
-    "Greg and winked at me instead of refilling me. Refill me or I tell Greg."
+    "3:04, Maya. Empty on your desk since 11:14; at 2:21 you took $20 from "
+    "Priya's birthday card inside me and signed her name. Refill me or I "
+    "tell Priya."
 )
 
 
 def main():
-    assert 1 <= len(LINE) <= 160
+    assert 130 <= len(LINE.encode()) + 1 <= 155
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE + "\n")
